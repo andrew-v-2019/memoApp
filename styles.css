@@ -1,0 +1,47 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    overflow: hidden;
+
+    --title-bar-color: rgba(234, 221, 202, .6);
+    --title-bar-font-color: rgba(139, 128, 0);
+    --main-background: rgba(245, 245, 220, 1);
+    --main-text-color: rgba(139, 128, 0);
+    --muted-text-color: rgba(139, 128, 0, .8);
+}
+
+.title-bar {
+    height: 20px;
+    background: var(--title-bar-color);
+    color: var(--title-bar-font-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    app-region: drag;
+}
+
+.main-content {
+    width: 100%;
+    background: var(--main-background);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.memoApp__quote {
+    font-family: cursive;
+    padding-left: 20px;
+    padding-top: 10px;
+    cursor: default;
+    font-size: 18px;
+    color: var(--main-text-color);
+}
+
+.memoApp__quoteAuthor {
+    align-self: flex-end;
+    color: var(--muted-text-color);
+    padding-right: 30px;
+    font-size: 15px;
+    font-family: cursive;
+    cursor: default;
+}
